@@ -1,0 +1,39 @@
+classes abstratas 
+
+métodos abstratos - obrigam as classes filhas a fazer sobrescrita
+
+INTERFACES
+ - Não tem a ver com interface gráfica!!!!
+
+	não possuem atributos, diferentemente das classes abstratas
+	classe totalmente abstrata, sem métodos concretos
+	apenas possui definição de métodos, sem os implementá-los
+	porém a classe que a implementa deve obrigatoriamente usa-los
+
+pode ser utilizada como um "esboço"/definição do que o sistema precisa, sem os detalhes (formas da implementação)
+
+quando uma classe concreta implementa a interface é colocado um IMPLEMENTS
+
+para a interface:: 
+public interface AreaCalculavel{ 	-- não tem parâmetros igual a uma classe normal
+	public double calcularArea();	-- definição do método
+}
+
+para a implementação na classe concreta:
+public class Quadrado implements AreaCalculavel{
+	private double lado;
+	public double calcularArea(){
+		return lado*lado;	-- método implementado com o corpo em si
+	}
+}
+
+
+
+interfaces podem estender outras interfaces (há herança entre elas)
+
+uma classe pode implementar uma ou mais interface
+
+
+
+
+
